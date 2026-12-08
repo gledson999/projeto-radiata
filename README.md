@@ -16,7 +16,8 @@ O principal objetivo deste projeto é fazer a traduçao do Radiata Stories para 
 
 A ferramenta de texto é bastante interativa pois possui um pré-visualizador em tempo real na qual você terá uma prévia de como ficará os textos no jogo e evitando que ocorram erros de textos ultrapassando o limite da tela.
 
-<img width="1409" height="718" alt="image" src="https://i.imgur.com/RnvgJNV.png" />
+<img width="1313" height="638" alt="image" src="https://github.com/user-attachments/assets/7d70d5bf-d8cc-4ecb-b8c7-c4374901169f" />
+
 
 Capturas de Telas do jogo:
 |<img width="480" height="360" alt="image" src="https://i.imgur.com/g5dOZL6.png" />|<img width="480" height="360" alt="image" src="https://i.imgur.com/1ZIVSo8.png" />|
